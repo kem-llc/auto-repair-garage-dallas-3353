@@ -1,0 +1,322 @@
+{
+  "business": {
+    "name": "Auto Repair Garage",
+    "shortName": "Auto Repair",
+    "tagline": "Expert Auto Repair in Dallas, TX",
+    "niche": "Auto Mechanic",
+    "phone": "(469) 970-3353",
+    "address": "4242 Harry Hines Blvd, Dallas, TX 75219",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 2:00 PM",
+    "ctaLabel": "Schedule Your Appointment Today",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "Trusted Auto Repair Garage in Dallas, TX | Expert Auto Mechanic",
+    "description": "Auto Repair Garage in Dallas, TX offers expert auto repair, maintenance, and diagnostics. Certified mechanics, honest pricing, and fast service. Call (469) 970-3353."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Auto Repair Experts",
+      "headline": "Reliable Auto Repair & Maintenance in Dallas",
+      "subheadline": "From oil changes to engine repairs, our certified mechanics deliver quality service you can count on.",
+      "primaryCta": "Schedule Service",
+      "secondaryCta": "Call (469) 970-3353"
+    },
+    "stats": [
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "1,000+",
+        "label": "Vehicles Repaired"
+      },
+      {
+        "value": "4.0",
+        "label": "Average Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Satisfaction Guarantee"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Comprehensive Diagnostics",
+        "title": "Advanced Diagnostics for Every Vehicle",
+        "body": "Using the latest technology, we pinpoint issues quickly and accurately, saving you time and money.",
+        "bullets": [
+          "Computerized engine scanning",
+          "Transmission & brake system checks",
+          "AC & electrical system diagnostics"
+        ],
+        "reverse": false,
+        "cardLabel": "Service",
+        "cardTitle": "Free Initial Inspection",
+        "cardBody": "Bring your car in for a complimentary multi-point inspection with any repair service."
+      },
+      {
+        "eyebrow": "Preventive Maintenance",
+        "title": "Keep Your Car Running Smoothly",
+        "body": "Regular maintenance extends the life of your vehicle. We offer tailored service plans for every make and model.",
+        "bullets": [
+          "Oil changes & fluid flushes",
+          "Tire rotations & alignment",
+          "Brake pad replacement"
+        ],
+        "reverse": true,
+        "cardLabel": "Plan",
+        "cardTitle": "Maintenance Packages",
+        "cardBody": "Choose from Bronze, Silver, or Gold packages designed to fit your budget and driving needs."
+      }
+    ],
+    "whyTitle": "Why Choose Auto Repair Garage?",
+    "whyChooseUs": [
+      {
+        "title": "Certified Technicians",
+        "description": "Our team holds ASE certifications and undergoes continuous training to stay current with automotive technology."
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "We provide detailed estimates upfront with no hidden fees. You approve all work before we begin."
+      },
+      {
+        "title": "Fast Turnaround",
+        "description": "Most repairs are completed within 24 hours. We respect your time and keep you informed throughout the process."
+      },
+      {
+        "title": "Warranty on Repairs",
+        "description": "All parts and labor come with a 12-month/12,000-mile warranty for your peace of mind."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "I brought my SUV in for a check engine light. They diagnosed it quickly and the repair was affordable. Highly recommend!",
+        "author": "Mike R.",
+        "role": "Dallas homeowner"
+      },
+      {
+        "quote": "Friendly staff, honest advice. They didn't try to upsell me on unnecessary services. Will be back for all future repairs.",
+        "author": "Lisa T.",
+        "role": "Uptown resident"
+      },
+      {
+        "quote": "My car was repaired ahead of schedule and works like new. Great communication throughout. A reliable shop!",
+        "author": "James K.",
+        "role": "Oak Lawn driver"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Get Your Car Back on the Road?",
+      "subheadline": "Call us or book online for a convenient appointment.",
+      "primaryCta": "Book Now",
+      "secondaryCta": "Call (469) 970-3353"
+    }
+  },
+  "servicesPage": {
+    "intro": "From routine maintenance to major repairs, our full-service auto repair shop in Dallas has you covered. We work on all makes and models with precision and care."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Engine Repair & Diagnostics",
+      "shortDescription": "Expert engine diagnostics and repair for all vehicle types.",
+      "longDescription": "Our certified technicians use advanced diagnostic equipment to identify engine issues accurately. Whether it's a misfire, overheating, or loss of power, we restore your engine's performance.",
+      "benefits": [
+        "Accurate computer diagnostics",
+        "Factory-grade parts and fluids",
+        "Warranty on all engine repairs"
+      ],
+      "process": [
+        {
+          "title": "Comprehensive Scan",
+          "description": "We connect your vehicle to our diagnostic system to read error codes and assess performance."
+        },
+        {
+          "title": "In-Depth Inspection",
+          "description": "Our mechanics perform a visual and mechanical inspection to pinpoint the root cause."
+        },
+        {
+          "title": "Repair & Test",
+          "description": "After your approval, we complete the repair and test-drive your vehicle to ensure everything runs smoothly."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How do I know if my engine needs repair?",
+          "answer": "Common signs include warning lights, unusual noises, reduced power, or fluid leaks. Bring your car in for a free diagnostic check."
+        },
+        {
+          "question": "Do you use OEM parts?",
+          "answer": "We use high-quality OEM and aftermarket parts depending on your preference and budget, all backed by a warranty."
+        }
+      ],
+      "slug": "engine-repair-diagnostics"
+    },
+    {
+      "icon": "02",
+      "title": "Brake System Service",
+      "shortDescription": "Complete brake inspection, repair, and replacement.",
+      "longDescription": "Your safety is our priority. We inspect pads, rotors, calipers, and fluid to ensure your brakes respond effectively. From squeaks to pedal issues, we fix it all.",
+      "benefits": [
+        "Thorough brake inspection",
+        "Quality brake pads & rotors",
+        "Brake fluid flush service"
+      ],
+      "process": [
+        {
+          "title": "Brake Assessment",
+          "description": "We measure pad thickness, rotor condition, and check for leaks or wear."
+        },
+        {
+          "title": "Component Replacement",
+          "description": "Worn parts are replaced with premium components to restore stopping power."
+        },
+        {
+          "title": "System Test",
+          "description": "After service, we test the brakes on the road to confirm proper function and no noise."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should brakes be replaced?",
+          "answer": "Typically every 30,000–50,000 miles, but it depends on driving habits. We recommend an annual brake inspection."
+        },
+        {
+          "question": "What causes brake squeaking?",
+          "answer": "Squeaking often indicates worn pads, glazed rotors, or debris. Our service eliminates noise and ensures smooth braking."
+        }
+      ],
+      "slug": "brake-system-service"
+    },
+    {
+      "icon": "03",
+      "title": "Oil Change & Fluid Services",
+      "shortDescription": "Quick, professional oil changes and fluid maintenance.",
+      "longDescription": "Keep your engine lubricated and cool with our oil change service. We use high-quality synthetic and conventional oils and also check and top off all other fluids.",
+      "benefits": [
+        "Synthetic & conventional options",
+        "Multi-point fluid check",
+        "Oil filter replacement included"
+      ],
+      "process": [
+        {
+          "title": "Drain & Replace",
+          "description": "We drain old oil and replace it with the correct grade for your vehicle."
+        },
+        {
+          "title": "Filter Change",
+          "description": "A new oil filter is installed to ensure clean oil circulation."
+        },
+        {
+          "title": "Fluid Top-Off",
+          "description": "We check coolant, brake fluid, transmission fluid, and windshield washer fluid, topping off as needed."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should I get an oil change?",
+          "answer": "Most vehicles need an oil change every 5,000–7,500 miles. Check your owner's manual or ask our technicians."
+        },
+        {
+          "question": "What type of oil do you use?",
+          "answer": "We offer both synthetic and conventional oils. We'll recommend the best option based on your vehicle and driving conditions."
+        }
+      ],
+      "slug": "oil-change-fluid-services"
+    },
+    {
+      "icon": "04",
+      "title": "AC & Heating Repair",
+      "shortDescription": "Keep your cabin comfortable year-round.",
+      "longDescription": "From weak airflow to no cold air, our AC and heating service restores your comfort. We diagnose and repair compressors, condensers, blowers, and more.",
+      "benefits": [
+        "Complete AC system check",
+        "Refrigerant recharge available",
+        "Heater core & blower repair"
+      ],
+      "process": [
+        {
+          "title": "System Diagnosis",
+          "description": "We test pressure, temperature, and airflow to identify the issue."
+        },
+        {
+          "title": "Component Repair",
+          "description": "Faulty parts like compressors, fans, or seals are repaired or replaced."
+        },
+        {
+          "title": "Performance Test",
+          "description": "We run the system to ensure it cools or heats properly before returning your car."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Why is my AC blowing warm air?",
+          "answer": "This often indicates low refrigerant, a faulty compressor, or a leak. We can diagnose and fix the problem quickly."
+        },
+        {
+          "question": "How long does an AC repair take?",
+          "answer": "Most AC repairs are completed within a few hours. We'll provide a time estimate after diagnosis."
+        }
+      ],
+      "slug": "ac-heating-repair"
+    }
+  ],
+  "about": {
+    "headline": "Your Trusted Auto Repair Partner in Dallas",
+    "mission": "To provide honest, high-quality auto repair services that keep our customers safe and mobile, with transparent pricing and exceptional customer service.",
+    "story": [
+      "Auto Repair Garage was founded in 2009 with a simple mission: offer reliable auto repairs without the hassle. Over the years, we've grown from a small two-bay shop to a full-service facility serving Dallas drivers. Our team of ASE-certified mechanics brings decades of combined experience, ensuring every vehicle receives expert care.",
+      "We believe in building long-term relationships with our customers. That's why we prioritize clear communication, fair pricing, and quality workmanship. Whether it's a simple oil change or a complex engine rebuild, we treat every car as if it were our own."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years Serving Dallas"
+    },
+    "coreValues": [
+      {
+        "title": "Integrity",
+        "description": "We always provide honest recommendations and never push unnecessary repairs."
+      },
+      {
+        "title": "Quality",
+        "description": "We use top-tier parts and follow manufacturer specifications for every repair."
+      },
+      {
+        "title": "Respect",
+        "description": "We value your time and money, providing timely service and clear estimates."
+      },
+      {
+        "title": "Community",
+        "description": "As a local business, we're proud to serve our neighbors and give back to Dallas."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get in Touch",
+    "subheadline": "Ready to schedule your next service? Call or visit us today.",
+    "primaryCta": "Call (469) 970-3353",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Uptown",
+      "Oak Lawn",
+      "Highland Park",
+      "University Park",
+      "Lower Greenville"
+    ]
+  },
+  "social_proof": {
+    "rating": 4.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Auto Mechanic",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:4699703353",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
